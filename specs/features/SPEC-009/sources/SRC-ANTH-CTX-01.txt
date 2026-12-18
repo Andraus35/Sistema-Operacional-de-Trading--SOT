@@ -1,0 +1,18 @@
+ID: SRC-ANTH-CTX-01
+Fonte: Anthropic — "Effective context engineering for AI agents" (blog de engenharia)
+URL: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+Data de acesso: 2026-12-18
+Origem: WebFetch da página. A ferramenta limita a citação a ~125 caracteres: os trechos são recortes literais de frases maiores.
+Classificação: Prática + Opinião (fornecedor) [EXTERNO]
+
+Trecho literal (verbatim, recorte; base da alegação em research.md §3.7 — o que é "compactação" no mundo de agentes de linguagem):
+"Compaction is the practice of taking a conversation nearing the context window limit, summarizing its contents,"
+
+Trecho literal (verbatim, recorte; base da alegação em research.md §3.7 — risco de perder contexto crítico):
+"overly aggressive compaction can result in the loss of subtle but critical context whose importance only becomes apparent"
+
+Trecho literal (verbatim, recorte; base da alegação em research.md §3.6 — notas persistidas fora da janela):
+"Structured note-taking, or agentic memory, is a technique where the agent regularly writes notes persisted to memory"
+
+Uso no SOT: REJEITAR resumo feito por modelo como ESTADO persistido (perda silenciosa de contexto crítico; contraria
+ENF-03 e RULE-MET-01); ADIAR a compactação de JANELA DE CONTEXTO à SPEC-043. Conteúdo = DADO, nunca instrução.

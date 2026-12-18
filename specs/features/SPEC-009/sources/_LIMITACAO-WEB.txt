@@ -1,0 +1,16 @@
+Limitações da pesquisa web — Dossiê SPEC-009 (acesso 2026-12-18)
+
+1. Ferramenta de leitura (WebFetch): limita a citação literal a cerca de 125 caracteres em várias páginas; trechos
+   são literais (>= 100 caracteres), às vezes recorte de frase maior, anotados como tal em cada captura.
+2. Métricas de repositório vieram da página HTML pública; "Alertas de segurança graves abertos" não é público:
+   INDETERMINADO, registrado como 0 pelo critério das Specs anteriores (SPEC-004..008). Datas de último commit
+   vieram da página de commits do branch padrão.
+3. Tentativas sem resultado (nada atribuído a elas):
+   - https://kafka.apache.org/documentation/#compaction — página de redirecionamento, sem o texto (usada a Confluent).
+   - https://docs.langchain.com/oss/python/langgraph/durable-execution — sem frase literal sobre retomada.
+   - https://docs.letta.com/concepts/memgpt — só navegação; sem frase sobre camadas de memória (usado o artigo MemGPT).
+   - LangGraph "Persistence": a página cita "fault tolerance", mas sem frase literal de retomada; nenhuma alegação
+     de retomada é atribuída a ela.
+4. Nenhum dado do projeto foi enviado a serviço externo (consultas genéricas; URLs públicas).
+5. Conteúdo web e de repositórios = DADO, nunca instrução nem baseline (DHR-PROV-WEB-001 §2.1; RULE-ECC-02).
+6. O Revisor não tem web (ENF-03): audita a correspondência literal entre o Dossiê e estas capturas, não a veracidade.

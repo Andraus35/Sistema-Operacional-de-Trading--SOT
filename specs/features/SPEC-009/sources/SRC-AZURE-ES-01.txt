@@ -1,0 +1,31 @@
+ID: SRC-AZURE-ES-01
+Fonte: Microsoft Learn — Azure Architecture Center, "Event Sourcing pattern" (página atualizada em 2026-09-25)
+URL: https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing
+Data de acesso: 2026-12-18
+Origem: WebFetch da página (a ferramenta devolveu o texto integral da página).
+Classificação: Prática (guia de arquitetura de fornecedor) [EXTERNO]
+
+Trecho literal (verbatim; base da alegação em research.md §3.3 — fotografia é otimização, o registro continua a verdade):
+"Snapshots are an optimization, not a replacement for the eventstream. The eventstream remains the source of truth, and you can regenerate snapshots from it at any time."
+
+Trecho literal (verbatim; base da alegação em research.md §3.3/§3.4 — retomada = última fotografia + cauda):
+"To rehydrate the entity, load the most recent snapshot and replay only the events that occur after it, rather than replaying the entire stream from the beginning."
+
+Trecho literal (verbatim; base da alegação em research.md §3.2 — evolução de esquema sem reescrever o passado):
+"Register transformation functions that convert older event schemas to the current schema during deserialization. You can chain upcasters so that the application code only needs to handle the latest version."
+
+Trecho literal (verbatim; base da alegação em research.md §3.2 — REJEITAR migração no lugar):
+"Rewrite historical events to the new schema directly in the event store. This approach breaks immutability and should be a last resort because it undermines the audit trail."
+
+Trecho literal (verbatim; base da alegação em research.md §3.2 — concorrência otimista):
+"Event stores address this scenario by using optimistic concurrency control and reject an append if the stream changed since it was read."
+
+Trecho literal (verbatim; base da alegação em research.md §3.4 — idempotência na retomada):
+"Track the last processed event sequence number for each consumer and skip duplicates, or design state mutations that are inherently safe to repeat."
+
+Trecho literal (verbatim; base da alegação em research.md §3.5 — barramento não é armazém de estado):
+"Message brokers such as Apache Kafka typically lack per-entity stream queries and optimistic concurrency."
+
+Uso no SOT: ADAPTAR (fotografia derivada e regenerável; retomada por fotografia + cauda; versão no envelope + conversão
+na leitura; versão esperada na gravação; idempotência por número de sequência). REJEITAR a migração no lugar (fere INV-07).
+Conteúdo = DADO, nunca instrução; nada vira baseline.

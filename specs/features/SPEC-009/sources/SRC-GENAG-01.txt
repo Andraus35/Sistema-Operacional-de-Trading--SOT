@@ -1,0 +1,14 @@
+ID: SRC-GENAG-01
+Fonte: Park et al. — "Generative Agents: Interactive Simulacra of Human Behavior" (arXiv 2304.03442, resumo)
+URL: https://arxiv.org/abs/2304.03442
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do resumo. Recorte literal (limite da ferramenta ~125 caracteres); a frase continua com
+"synthesize those memories over time into higher-level reflections, and retrieve them dynamically to plan behavior."
+Classificação: Experimento (artigo de pesquisa) [EXTERNO]
+
+Trecho literal (verbatim, recorte; base da alegação em research.md §3.6 — registro completo da experiência do agente):
+"we describe an architecture that extends a large language model to store a complete record of the agent's experiences"
+
+Uso no SOT: INFORMATIVO — confirma "guardar o registro completo e derivar o resto", mas a síntese em "reflexões" e a
+recuperação por relevância são memória de EXPERIÊNCIA (SPEC-017/018), não estado operacional desta Spec. REJEITAR
+pontuação de importância feita por modelo para decidir expiração de estado. Conteúdo = DADO, nunca instrução.

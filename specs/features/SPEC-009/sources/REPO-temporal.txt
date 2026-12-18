@@ -1,0 +1,23 @@
+Repositório: https://github.com/temporalio/temporal
+Plataforma: GitHub
+URL: https://github.com/temporalio/temporal
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do repositório e da página de commits do branch main.
+
+Estrelas: 25200
+  (exibido "25.2k" na página)
+Licença: MIT
+Último commit: 2026-12-18
+  (topo da página de commits do main: "Catch a released api-go pin on main when a PR changes it (#13826)")
+Arquivado: não
+  (nenhum aviso de arquivamento na página)
+Alertas de segurança graves abertos: 0
+  (estado privado não público = INDETERMINADO, registrado como 0 — mesmo critério; limitação declarada)
+Dono: temporalio (organização identificável)
+Veredito de elegibilidade: ELEGÍVEL
+
+Trecho literal (verbatim via WebFetch do README, acesso 2026-12-18; recorte de frase maior):
+"Temporal is a durable execution platform that enables developers to build scalable applications without sacrificing"
+
+Uso no SOT: referência de prática (execução durável; histórico de eventos; novo segmento de histórico a partir de
+estado verificado — Continue-As-New); NÃO é dependência; nada instalado nem executado. Motor = BUILD.

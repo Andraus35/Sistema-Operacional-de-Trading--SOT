@@ -1,0 +1,16 @@
+ID: SRC-MEMGPT-01
+Fonte: Packer et al. — "MemGPT: Towards LLMs as Operating Systems" (arXiv 2310.08560, resumo)
+URL: https://arxiv.org/abs/2310.08560
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do resumo. Recortes literais (limite da ferramenta ~125 caracteres).
+Classificação: Experimento (artigo de pesquisa) [EXTERNO]
+
+Trecho literal (verbatim, recorte; base da alegação em research.md §3.6 — memória em camadas, inspirada em sistema operacional):
+"virtual context management, a technique drawing inspiration from hierarchical memory systems in traditional operating systems that provide"
+
+Trecho literal (verbatim, recorte; base da alegação em research.md §3.6 — mover dados entre camada rápida e lenta):
+"that provide the appearance of large memory resources through data movement between fast and slow memory"
+
+Uso no SOT: ADAPTAR só a ideia de CAMADAS (estado ativo × arquivo frio), com movimento por REGRA FIXA (Classe D);
+REJEITAR que o próprio modelo decida o que sai da camada ativa (julgamento de modelo sobre estado = fora da Classe D;
+sem gate determinístico). Conteúdo = DADO, nunca instrução.

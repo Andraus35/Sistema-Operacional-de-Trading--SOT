@@ -1,0 +1,26 @@
+Repositório: https://github.com/kurrent-io/KurrentDB
+Plataforma: GitHub
+URL: https://github.com/kurrent-io/KurrentDB
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do repositório, da página de commits do branch master e do arquivo LICENSE.md.
+
+Estrelas: 5900
+  (exibido "5.9k" na página)
+Licença: Kurrent License v1
+  (título do LICENSE.md: "Kurrent License v1"; primeira frase: "Copyright (c) 2011-2026, Kurrent, Inc. All rights reserved.";
+   fora da lista de licenças abertas conhecidas da régua Equilibrada)
+Último commit: 2026-12-17
+  (topo da página de commits do master: "Upgrade packages for GHSA-r8j6-g85r-97q8 and GHSA-rqwp-67g9-2w53 (#5865)")
+Arquivado: não
+  (nenhum aviso de arquivamento na página)
+Alertas de segurança graves abertos: 0
+  (estado privado não público = INDETERMINADO, registrado como 0 — mesmo critério; limitação declarada)
+Dono: kurrent-io (organização identificável; Kurrent, Inc.)
+Veredito de elegibilidade: NÃO ELEGÍVEL
+  (motivo: licença fora da lista de licenças abertas conhecidas — RULE-ECC-06)
+
+Trecho literal (verbatim via WebFetch do README, acesso 2026-12-18):
+"KurrentDB is a database that's engineered for modern software applications and event-driven architectures."
+
+Uso no SOT: registrado e DESCARTADO — banco dedicado a fluxos de eventos (antigo EventStoreDB); nada aproveitado
+do repositório. Transparência da régua.

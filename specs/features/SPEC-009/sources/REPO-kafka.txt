@@ -1,0 +1,24 @@
+Repositório: https://github.com/apache/kafka
+Plataforma: GitHub
+URL: https://github.com/apache/kafka
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do repositório e da página de commits do branch trunk.
+
+Estrelas: 34500
+  (exibido "34.5k" na página)
+Licença: Apache-2.0
+Último commit: 2026-12-18
+  (topo da página de commits do trunk: "KAFKA-21347 Add release.py blog subcommand to generate initial blog post (#24025)")
+Arquivado: não
+  (nenhum aviso de arquivamento na página)
+Alertas de segurança graves abertos: 0
+  (estado privado não público = INDETERMINADO, registrado como 0 — mesmo critério; limitação declarada)
+Dono: apache (Apache Software Foundation — organização identificável)
+Veredito de elegibilidade: ELEGÍVEL
+
+Trecho literal (verbatim via WebFetch do README, acesso 2026-12-18; recorte de frase maior):
+"Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data"
+
+Uso no SOT: referência de CONTRASTE — a "compactação por chave" (guarda só o último valor) é rejeitada para o estado
+(fere INV-07); e "barramento não é armazém de estado" confirma a fronteira já homologada da SPEC-005 (transporte ≠
+fonte de verdade). NÃO é dependência; nada instalado nem executado.

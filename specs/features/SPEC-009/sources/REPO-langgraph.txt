@@ -1,0 +1,23 @@
+Repositório: https://github.com/langchain-ai/langgraph
+Plataforma: GitHub
+URL: https://github.com/langchain-ai/langgraph
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do repositório e da página de commits do branch main.
+
+Estrelas: 46500
+  (exibido "46.5k" na página)
+Licença: MIT
+Último commit: 2026-12-17
+  (topo da página de commits do main: "feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192)")
+Arquivado: não
+  (nenhum aviso de arquivamento na página)
+Alertas de segurança graves abertos: 0
+  (estado privado não público = INDETERMINADO, registrado como 0 — mesmo critério das Specs anteriores; limitação declarada)
+Dono: langchain-ai (organização identificável; LangChain Inc.)
+Veredito de elegibilidade: ELEGÍVEL
+
+Trecho literal (verbatim via WebFetch do README, acesso 2026-12-18; recorte de frase maior):
+"Build agents that persist through failures and can run for extended periods, automatically resuming from"
+
+Uso no SOT: referência de prática (estado de execução salvo em pontos de controle; retomada após falha; separação
+memória curta por execução × memória longa); NÃO é dependência; nada instalado nem executado. Motor = BUILD.

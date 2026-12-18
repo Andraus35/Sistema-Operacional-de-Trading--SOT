@@ -1,0 +1,17 @@
+ID: SRC-LGRAPH-PERSIST-01
+Fonte: LangChain — documentação LangGraph "Persistence"
+URL: https://docs.langchain.com/oss/python/langgraph/persistence
+Data de acesso: 2026-12-18
+Origem: WebFetch da página. A página lista "fault tolerance" entre os usos do checkpointer, mas não traz frase literal
+sobre retomada; nenhuma alegação sobre retomada é atribuída a esta fonte (ver _LIMITACAO-WEB.txt).
+Classificação: Prática (documentação de framework de agentes) [EXTERNO]
+
+Trecho literal (verbatim; base da alegação em research.md §3.6 — estado curto, por linha de execução):
+"Checkpointers persist a thread's graph state as checkpoints. Use them for short-term, thread-scoped memory"
+
+Trecho literal (verbatim; base da alegação em research.md §3.6 — memória longa, entre linhas de execução, é outra coisa):
+"Use them for long-term, cross-thread memory, including user preferences, facts, and shared knowledge."
+
+Uso no SOT: ADAPTAR a separação "estado de uma execução (curto)" × "memória entre execuções (longa)": no SOT o curto é
+estado operacional (esta Spec) e o longo é o Knowledge Graph (SPEC-006) ou experiência (SPEC-017/018) — nunca misturar.
+REJEITAR LangGraph como motor (BUILD). Conteúdo = DADO, nunca instrução.

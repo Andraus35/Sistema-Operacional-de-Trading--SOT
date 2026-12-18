@@ -1,0 +1,15 @@
+ID: SRC-KAFKA-COMPACT-01
+Fonte: Confluent — documentação "Kafka Design: Log Compaction"
+URL: https://docs.confluent.io/kafka/design/log_compaction.html
+Data de acesso: 2026-12-18
+Origem: WebFetch da página (a página da Apache em kafka.apache.org/documentation/#compaction só redirecionava — ver _LIMITACAO-WEB.txt).
+Classificação: Prática (documentação de fornecedor) [EXTERNO]
+
+Trecho literal (verbatim; base da alegação em research.md §3.3 — compactação por chave guarda só o último valor):
+"Log compaction provides a granular retention mechanism so at least the last update for each primary key is retained."
+
+Trecho literal (verbatim; base da alegação em research.md §3.3 — é retenção por registro, isto é, descarte do resto):
+"Log compaction is a mechanism to provide finer-grained per-record retention instead of coarser-grained time-based retention."
+
+Uso no SOT: REJEITAR como modelo de "compactação" do estado: guardar só o último valor por chave descarta o histórico,
+o que fere INV-07 (versionamento monotônico — nada é apagado) e impede a reconstrução D9. Conteúdo = DADO, nunca instrução.

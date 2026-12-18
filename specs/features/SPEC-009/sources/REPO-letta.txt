@@ -1,0 +1,24 @@
+Repositório: https://github.com/letta-ai/letta
+Plataforma: GitHub
+URL: https://github.com/letta-ai/letta
+Data de acesso: 2026-12-18
+Origem: WebFetch da página do repositório e da página de commits do branch main.
+
+Estrelas: 25800
+  (exibido "25.8k" na página)
+Licença: Apache-2.0
+Último commit: 2026-10-18
+  (topo da página de commits do main: "docs: remove desktop app mention from README (#3454)"; 61 dias antes do acesso)
+Arquivado: não
+  (nenhum aviso de arquivamento na página)
+Alertas de segurança graves abertos: 0
+  (estado privado não público = INDETERMINADO, registrado como 0 — mesmo critério; limitação declarada)
+Dono: letta-ai (organização identificável)
+Veredito de elegibilidade: ELEGÍVEL
+
+Trecho literal (verbatim via WebFetch do README, acesso 2026-12-18):
+"Build stateful agents with memory that can learn and improve over time. Letta (f.k.a. MemGPT) is actively developed."
+
+Uso no SOT: referência de prática (agente com estado persistente e memória em camadas — ativa × arquivo); serve de
+CONTRASTE: lá o próprio modelo edita a memória; no SOT o estado é gravado por regra fixa (Classe D). NÃO é dependência;
+nada instalado nem executado.
