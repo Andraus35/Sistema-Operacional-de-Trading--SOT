@@ -53,3 +53,6 @@ R1-m07|MENOR|C06|Estimativa central fora da faixa declarada sem explicação|Dec
 
 ## Adendo do Orquestrador — guarda G1 pós-Revisor (DHR-AUDITOR-EXTERNO-018), 2026-12-18
 O relatório do Revisor declara ter aberto nesta sessão `ROADMAP.md` (l.36, 206–209, 525), `atomic-spec.md` (l.377, 453, 455), `backlog/RMR-001_Painel_Backlog.md` (l.64, 110), `CONFLICT-MAP` (l.143–147) e os planos/atas citados. O Orquestrador **não reabriu** esses arquivos nesta rodada para reconferir as linhas; as verificações de processo que ele mesmo rodou foram só as Classe D (`check_repo_research`, `check_doc_sync`, `backlog_triggers --abertura SPEC-009`, `loop_ledger --retro-check SPEC-008`). Sem contradição conhecida.
+
+### Adendo G1 (complemento) — `governance/RULES.md`
+Aberto agora por Grep: existem `RULE-ECC-01` (l.435), `RULE-ECC-02` (l.451), `RULE-ECC-03` RESERVADA (l.463), `RULE-ECC-04` (l.467), `RULE-ECC-05` (l.480), `RULE-ECC-06` (l.499) e `RULE-ECC-07` (l.518), além de `RULE-SEM-01..03` (l.687–689) e `RULE-HV-01..04` (l.412–427) — as regras que o parecer invoca existem com a numeração citada. O texto de cada uma não foi relido inteiro pelo Orquestrador; sem contradição com o parecer.
